@@ -223,4 +223,4 @@ The BTCPay Server Project is proudly supported by these entities through the [BT
 [![Coincards](BTCPayServer/wwwroot/img/readme/supporter_coincards.svg)](https://coincards.com/)
 [![IVPN](BTCPayServer/wwwroot/img/readme/supporter_ivpn.svg)](https://ivpn.net/)
 
-If you'd like to support the project, please visit the [donation page](https://btcpayserver.org/donate/).
+cash app me @ https://cashapp.com/bullfukkinsit.com
